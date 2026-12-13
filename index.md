@@ -59,3 +59,33 @@ Integrated Google Gemini AI to generate personalized, budget-friendly activity s
 **Technical:** Java · Python · SQL · MongoDB · PHP · Bash · GitHub · Microsoft Office
 
 **Professional:** Communication · Data Analysis · Data Literacy · Customer Service · Problem-Solving · Leadership · Collaboration · Organization · Adaptability · Time Management · Critical Thinking
+
+**--------- What I Can Do ---------**
+
+**Work with Data**
+- Write SQL queries to pull, filter, and summarize data
+- Explore and clean datasets to find trends and insights
+- Explain findings clearly to technical and non-technical audiences
+
+**Build Databases**
+- Design and build relational databases with SQL
+- Work with NoSQL databases like MongoDB
+- Connect databases to web applications using PHP
+
+**Write Code**
+- Build programs in Java
+- Automate tasks with Bash scripts
+- Manage and share projects with Git and GitHub
+
+**Solve Technical Problems**
+- Troubleshoot hardware, software, and account issues
+- Support users patiently and professionally
+- Know when and how to escalate complex problems
+
+**Design User-Friendly Apps**
+- Prototype apps with a focus on user experience (award-winning UX design at RamHacks)
+- Integrate AI tools like Google Gemini into app ideas
+
+**Lead and Teach**
+- Organize events and introduce beginners to coding
+- Lead teams and collaborate with partners on projects
