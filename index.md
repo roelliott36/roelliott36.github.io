@@ -15,7 +15,7 @@ Central Islip High School · 2020 – 2024
 Member, National Honor Society
 President, Science and Technology Entry Program (STEP), sponsored by New York Institute of Technology (NYIT)
 
-Experience ----------------------------------------------------------
+---------------------------------------------------------- Experience ----------------------------------------------------------
 
 IT Help Desk Technician — Zwanger-Pesiri Radiology
 
@@ -33,16 +33,16 @@ Organized and hosted a Code.org Hour of Code event through CSTEP
 Introduced students to coding through hands-on programming activities
 Encouraged student participation in STEM and computer science
 
-Projects ----------------------------------------------------------
+---------------------------------------------------------- Projects ----------------------------------------------------------
 
 CoinNect — RamHacks Hackathon
 
-April 2026 · 🏆 Google Developer Group Subtrack Winner for UX Design
+April 2026 · Google Developer Group Subtrack Winner for UX Design
 
 Collaborated with a partner to design CoinNect, a budgeting app prototype where users connect with friends to compete in budgeting and financial challenges
 Integrated Google Gemini AI to generate personalized, budget-friendly activity suggestions based on users' financial goals
 
-Honors & Certifications ----------------------------------------------------------
+---------------------------------------------------------- Honors & Certifications ----------------------------------------------------------
 
 DASAP Leadership Institute — Certified Participant (March 2026): Developed leadership, communication, networking, and professional skills
 Newsday's Annual Extraordinary Senior Recognition — Recognized Senior (June 2024): Recognized for leadership, academic achievement, resilience, and positive contributions to the school and community
@@ -51,7 +51,7 @@ Kaplan: Python and Math Fundamentals
 Kaplan: Foundations of Data Literacy
 Kaplan: Exploratory Data Analysis
 
-Skills ----------------------------------------------------------
+---------------------------------------------------------- Skills ----------------------------------------------------------
 
 Technical: Java · SQL · MongoDB · PHP · Bash · GitHub · Microsoft Office
 
