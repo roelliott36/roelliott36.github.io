@@ -8,14 +8,14 @@ My goal: to begin my career as a Data Analyst and grow into a Data Engineer, bui
 
 **Farmingdale State College ·** *2024 – Present*
 
-**- Dean's List recipient for multiple semesters**
-**- Member:** *Tri-Alpha Honor Society*
-**- Member:** *CSTEP Advisory Committee*
+- **Dean's List recipient for multiple semesters**
+- **Member:** *Tri-Alpha Honor Society*
+- **Member:** *CSTEP Advisory Committee*
 
 **Central Islip High School** · *2020 – 2024*
 
-**- Member:** *National Honor Society*
-**- President:** *Science and Technology Entry Program (STEP), sponsored by New York Institute of Technology (NYIT)*
+- **Member:** *National Honor Society*
+- **President:** *Science and Technology Entry Program (STEP), sponsored by New York Institute of Technology (NYIT)*
 
 **--------- Experience ---------**
 
@@ -47,12 +47,12 @@ Integrated Google Gemini AI to generate personalized, budget-friendly activity s
 
 **--------- Honors & Certifications ---------**
 
-**- DASAP Leadership Institute —** *Certified Participant (March 2026)*: Developed leadership, communication, networking, and professional skills
-**- Newsday's Annual Extraordinary Senior Recognition — Recognized Senior (June 2024):** Recognized for leadership, academic achievement, resilience, and positive contributions to the school and community
+- **DASAP Leadership Institute —** *Certified Participant (March 2026)*: Developed leadership, communication, networking, and professional skills
+- **Newsday's Annual Extraordinary Senior Recognition — Recognized Senior (June 2024):** Recognized for leadership, academic achievement, resilience, and positive contributions to the school and community
 
-**- Kaplan:** *Python and Math Fundamentals*
-**- Kaplan:** *Foundations of Data Literacy*
-**- Kaplan:** *Exploratory Data Analysis*
+- **Kaplan:** *Python and Math Fundamentals*
+- **Kaplan:** *Foundations of Data Literacy*
+- **Kaplan:** *Exploratory Data Analysis*
 
 **--------- Skills ---------**
 
