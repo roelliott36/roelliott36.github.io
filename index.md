@@ -1,10 +1,10 @@
-**---------------------------------------------------------- Intro ----------------------------------------------------------**
+**--------- Intro ---------**
 
-I'm a student at Farmingdale State College who is passionate about working with data, from designing and building databases to uncovering insights through data analytics. I currently work as an IT Help Desk Technician and love building things that solve real problems.
+I'm a student at Farmingdale State College who is passionate about working with data, from designing and building databases to uncovering insights through data analytics. I currently work as an IT Help Desk Technician and love building solutions to real problems.
 
 My goal: to begin my career as a Data Analyst and grow into a Data Engineer, building the systems and pipelines that turn raw data into meaningful decisions.
 
-**---------------------------------------------------------- Education ----------------------------------------------------------**
+**--------- Education ---------**
 
 **Farmingdale State College ·** *2024 – Present*
 
@@ -17,7 +17,7 @@ My goal: to begin my career as a Data Analyst and grow into a Data Engineer, bui
 **Member:** *National Honor Society*
 **President:** *Science and Technology Entry Program (STEP), sponsored by New York Institute of Technology (NYIT)*
 
-**---------------------------------------------------------- Experience ----------------------------------------------------------**
+**--------- Experience ---------**
 
 **IT Help Desk Technician —** *Zwanger-Pesiri Radiology*
 
@@ -36,7 +36,7 @@ Troubleshoot hardware, software, and account-related issues, escalating complex 
 - Introduced students to coding through hands-on programming activities
 - Encouraged student participation in STEM and computer science
 
-**---------------------------------------------------------- Projects ----------------------------------------------------------**
+**--------- Projects ---------**
 
 **CoinNect —** *RamHacks Hackathon*
 
@@ -45,7 +45,7 @@ Troubleshoot hardware, software, and account-related issues, escalating complex 
 Collaborated with a partner to design CoinNect, a budgeting app prototype where users connect with friends to compete in budgeting and financial challenges
 Integrated Google Gemini AI to generate personalized, budget-friendly activity suggestions based on users' financial goals
 
-**---------------------------------------------------------- Honors & Certifications ----------------------------------------------------------**
+**--------- Honors & Certifications ---------**
 
 **DASAP Leadership Institute —** *Certified Participant (March 2026)*: Developed leadership, communication, networking, and professional skills
 **Newsday's Annual Extraordinary Senior Recognition — Recognized Senior (June 2024):** Recognized for leadership, academic achievement, resilience, and positive contributions to the school and community
@@ -54,7 +54,7 @@ Integrated Google Gemini AI to generate personalized, budget-friendly activity s
 **Kaplan:** *Foundations of Data Literacy*
 **Kaplan:** *Exploratory Data Analysis*
 
-**---------------------------------------------------------- Skills ----------------------------------------------------------**
+**--------- Skills ---------**
 
 **Technical:** Java · SQL · MongoDB · PHP · Bash · GitHub · Microsoft Office
 
